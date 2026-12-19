@@ -1,0 +1,39 @@
+{
+  "JXE-PRO-GLORY": {
+    "credits": 500,
+    "created": 1797680844.0243876,
+    "used_by": null
+  },
+  "JXE-WELCOME": {
+    "credits": 50,
+    "created": 1797680844.024388,
+    "used_by": null
+  },
+  "JXE-37DDDC8B": {
+    "credits": 4,
+    "created": 1797680912.4328783,
+    "used_by": "__admin__",
+    "used_at": 1797680925.850844
+  },
+  "JXE-48E55DDD": {
+    "credits": 4,
+    "created": 1797680971.1913395,
+    "used_by": null
+  },
+  "JXE-33A339ED": {
+    "credits": 4,
+    "created": 1797680971.1913395,
+    "used_by": null
+  },
+  "JXE-85DCE1F4": {
+    "credits": 4,
+    "created": 1797680971.1913395,
+    "used_by": null
+  },
+  "JXE-44999AA0": {
+    "credits": 4,
+    "created": 1797680992.8499649,
+    "used_by": "__admin__",
+    "used_at": 1797681002.7546396
+  }
+}
